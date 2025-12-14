@@ -36,3 +36,17 @@
     transform: rotate(360deg);
   }
 }
+
+/* Pharmacy Finder Colors */
+:root {
+  --pharmacy-teal: #0ea5a4;
+  --pharmacy-blue: #0ea5e9;
+  --pharmacy-orange: #f97316;
+}
+
+.pharmacy-teal { color: var(--pharmacy-teal); }
+.pharmacy-blue { color: var(--pharmacy-blue); }
+.pharmacy-orange { color: var(--pharmacy-orange); }
+.bg-pharmacy-teal { background-color: var(--pharmacy-teal); }
+.bg-pharmacy-blue { background-color: var(--pharmacy-blue); }
+.bg-pharmacy-orange { background-color: var(--pharmacy-orange); }
